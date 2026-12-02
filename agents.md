@@ -21,6 +21,10 @@
 - **App Specific** :
   - `Hyper` + `d`, `f`, `g`
 
+## Après chaque modification
+
+Les fichiers de ce dossier ne sont qu'un catalogue d'import : Karabiner applique `~/.config/karabiner/karabiner.json`. Après toute modif, toujours rappeler à l'utilisateur de recharger dans Karabiner-Elements (Complex Modifications : retirer la règle modifiée puis la réimporter). Ne jamais modifier `karabiner.json` directement.
+
 ## Modificateurs maintenus
 
 Ne jamais synthétiser un modificateur dans `to` (ex. `ctrl`+`tab`) : Karabiner le relâche au premier mouvement de souris ou de trackpad, le maintien casse. Mettre la touche réellement enfoncée en `optional` (ex. `right_control`), jamais en `mandatory`, et générer `"to": [{ "key_code": "tab" }]`.
