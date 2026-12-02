@@ -342,7 +342,7 @@
           },
           "to": [
             {
-              "shell_command": "open -b net.whatsapp.WhatsApp"
+              "shell_command": "open -b me.paolino.fastsapp"
             }
           ]
         },
@@ -407,7 +407,7 @@
           ]
         },
         {
-          "description": "hyper A -> cmux",
+          "description": "hyper A -> ghostty",
           "type": "basic",
           "from": {
             "key_code": "q",
@@ -424,7 +424,7 @@
           },
           "to": [
             {
-              "shell_command": "[ -n \"$(/usr/bin/lsappinfo info -app com.cmuxterm.app)\" ] && /usr/bin/open -b com.cmuxterm.app"
+              "shell_command": "[ -n \"$(/usr/bin/lsappinfo info -app com.mitchellh.ghostty)\" ] && /usr/bin/open -b com.mitchellh.ghostty"
             }
           ]
         },
@@ -434,11 +434,7 @@
           "from": {
             "key_code": "e",
             "modifiers": {
-              "mandatory": [
-                "right_command",
-                "right_shift",
-                "right_option"
-              ],
+              "mandatory": ["right_command", "right_shift", "right_option"],
               "optional": ["right_control"]
             }
           },

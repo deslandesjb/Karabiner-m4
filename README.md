@@ -25,7 +25,7 @@ Configuration personnalisée pour macOS via Karabiner Elements.
   - `Hyper + W` : **WhatsApp**
   - `Hyper + X` : **Spark**
   - `Hyper + C` : **Teams**
-  - `Hyper + Cmd + Z` : **cmux**
+  - `Hyper + Cmd + Z` : **Ghostty**
 
 ### ✱ Système & Input ✱ (BASE.json)
 
