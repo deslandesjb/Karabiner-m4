@@ -281,7 +281,7 @@
           ]
         },
         {
-          "description": "hyper Q (physique) -> f16 (pour que hyper q fonctionne)",
+          "description": "hyper Q (physique) -> cmd opt left",
           "type": "basic",
           "from": {
             "key_code": "a",
@@ -296,13 +296,29 @@
           },
           "to": [
             {
-              "key_code": "f16",
-              "modifiers": [
+              "key_code": "left_arrow",
+              "modifiers": ["left_command", "left_option"]
+            }
+          ]
+        },
+        {
+          "description": "hyper S -> cmd opt right",
+          "type": "basic",
+          "from": {
+            "key_code": "s",
+            "modifiers": {
+              "mandatory": [
                 "right_command",
                 "right_control",
                 "right_shift",
                 "right_option"
               ]
+            }
+          },
+          "to": [
+            {
+              "key_code": "right_arrow",
+              "modifiers": ["left_command", "left_option"]
             }
           ]
         },
